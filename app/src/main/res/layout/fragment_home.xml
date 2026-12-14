@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/frameLayout2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".HomeFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+
+    <TextView
+        android:id="@+id/temperatureText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="65dp"
+        android:fontFamily="@font/urbanist"
+        android:text="--°C"
+        android:textColor="@color/white"
+        android:textSize="65sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/cityText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:drawableEnd="@drawable/outline_location_on_24"
+        android:drawablePadding="5dp"
+        android:drawableTint="@color/white"
+        android:fontFamily="@font/urbanist"
+        android:text="city"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/temperatureText" />
+
+    <ImageView
+        android:id="@+id/weatherIcon"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/ic_01d"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cityText" />
+
+    <LinearLayout
+        android:id="@+id/group_rain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="280dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toStartOf="@+id/group_humid"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbanist"
+            android:text="feels: "
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/feelslikeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbanist"
+            android:text="--°C"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/group_humid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="@+id/group_rain"
+        app:layout_constraintEnd_toStartOf="@+id/group_wind"
+        app:layout_constraintStart_toEndOf="@+id/group_rain"
+        app:layout_constraintTop_toTopOf="@+id/group_rain">
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbanist"
+            android:text="humid: "
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/humidityText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbanist"
+            android:text="--%"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/group_wind"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="@+id/group_rain"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/group_humid"
+        app:layout_constraintTop_toTopOf="@+id/group_rain">
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbanist"
+            android:text="wind: "
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/windText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/urbanist"
+            android:text="km/h"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/fetchWeatherButton"
+        android:layout_width="203dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="15dp"
+        android:backgroundTint="#2B3A67"
+        android:fontFamily="@font/urbanist"
+        android:text="Refresh"
+        android:textColor="#FFF"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/group_fore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/group_humid">
+
+        <FrameLayout
+            android:layout_width="120dp"
+            android:layout_height="240dp"
+            android:layout_margin="4dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/background2" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:id="@+id/weekText1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="5sp"
+                    android:fontFamily="@font/urbanist"
+                    android:text="Monday"
+                    android:layout_gravity="top|center_horizontal"
+                    android:textColor="@color/black" />
+
+                <ImageView
+                    android:id="@+id/wIcon1"
+                    android:layout_width="50sp"
+                    android:layout_height="50sp"
+                    android:paddingBottom="5sp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:src="@drawable/ic_70" />
+
+                <TextView
+                    android:id="@+id/tempText1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="30sp"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black" />
+
+                <TextView
+                    android:id="@+id/fore_maxTempText1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black"/>
+
+                <TextView
+                    android:id="@+id/fore_minTempText1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black"/>
+                <TextView
+                    android:id="@+id/fore_PSRText1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="Low"
+                    android:textColor="@color/black"/>
+
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout
+            android:layout_width="125dp"
+            android:layout_height="240dp"
+            android:layout_margin="4dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/background2" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:id="@+id/weekText2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="5sp"
+                    android:fontFamily="@font/urbanist"
+                    android:text="Monday"
+                    android:layout_gravity="top|center_horizontal"
+                    android:textColor="@color/black" />
+
+                <ImageView
+                    android:id="@+id/wIcon2"
+                    android:layout_width="50sp"
+                    android:layout_height="50sp"
+                    android:paddingBottom="5sp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:src="@drawable/ic_70" />
+
+                <TextView
+                    android:id="@+id/tempText2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="30sp"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black" />
+
+                <TextView
+                    android:id="@+id/fore_maxTempText2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black"/>
+
+                <TextView
+                    android:id="@+id/fore_minTempText2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black"/>
+                <TextView
+                    android:id="@+id/fore_PSRText2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="Low"
+                    android:textColor="@color/black"/>
+
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout
+            android:layout_width="125dp"
+            android:layout_height="240dp"
+            android:layout_margin="4dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/background2" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:id="@+id/weekText3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="5sp"
+                    android:fontFamily="@font/urbanist"
+                    android:text="Monday"
+                    android:layout_gravity="top|center_horizontal"
+                    android:textColor="@color/black" />
+
+                <ImageView
+                    android:id="@+id/wIcon3"
+                    android:layout_width="50sp"
+                    android:layout_height="50sp"
+                    android:paddingBottom="5sp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:src="@drawable/ic_70" />
+
+                <TextView
+                    android:id="@+id/tempText3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="30sp"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black" />
+
+                <TextView
+                    android:id="@+id/fore_maxTempText3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black"/>
+
+                <TextView
+                    android:id="@+id/fore_minTempText3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="--°C"
+                    android:textColor="@color/black"/>
+                <TextView
+                    android:id="@+id/fore_PSRText3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:fontFamily="@font/urbanist"
+                    android:text="Low"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

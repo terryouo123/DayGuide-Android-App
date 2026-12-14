@@ -1,0 +1,188 @@
+<resources>
+    <string name="app_name">WeatherAppProject</string>
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome!"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.\n\n
+        Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
+        egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
+        neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
+        fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
+        molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
+        bibendum, vel congue leo egestas.\n\n
+        Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
+        amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
+        molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
+        interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
+        lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
+        in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
+        est.\n\n
+        Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
+        Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
+        non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
+        eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
+        quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
+        ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
+        placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
+        convallis.\n\n
+        Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
+        malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
+        gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
+        libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
+        sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
+        libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+    </string>
+
+    <string name="readme_text" translatable="false">
+    ===============================================
+    Smart Timetable and Calendar Assistant
+    README
+    ===============================================
+
+    Project Name: Timetable + Calendar Assistant
+    Version: 1.0
+    Developer: [Your Name / Team Name]
+
+    ---------------------------------------------------------------------
+    1. App Overview
+    ---------------------------------------------------------------------
+    This app combines a customizable weekly timetable with an event calendar.
+    - Timetable: Customizable time slots (up to 10), 7 days a week, each cell editable.
+    Supports 1‑hour‑before reminders for any non‑empty cell.
+    - Calendar: Monthly calendar view for years 2026–2035 (10 years). Add events with
+    colored tags (red, orange, yellow, green) and optional reminders.
+
+    All times are based on Hong Kong timezone (Asia/Hong_Kong). Reminders use system
+    alarms and notifications.
+
+    ---------------------------------------------------------------------
+    2. Main Features
+    ---------------------------------------------------------------------
+    【Timetable Module】
+    - Default 5 time slots (8am, 9am, 10am, 11am, 12pm). You can add up to 5 more.
+    - Each time label is editable (tap the label to change, e.g., "2pm").
+    - Each cell (day × time slot) is editable (supports multi‑line text).
+    - If a cell is not empty, the app automatically schedules a reminder 1 hour before
+    that time slot.
+    - Each row has a delete button (❌) to remove the entire time slot.
+
+    【Calendar Module】
+    - Monthly calendar, navigate with Previous/Next month buttons.
+    - Tap any date to add an event. Required fields:
+    * Title (mandatory)
+    * Tag (Homework / Exam / Important / Work) – colors: Red / Orange / Yellow / Green
+    * Optional reminder date and time
+    - Dates with events show colored dots below the day number.
+    - (Current version supports adding events only; edit/delete can be added later.)
+
+    【General】
+    - Real‑time clock at the top showing Hong Kong time (HH:MM:SS).
+    - All data stored locally (Room database + state persistence).
+    - Screen rotation preserves all data.
+
+    ---------------------------------------------------------------------
+    3. Technical Implementation
+    ---------------------------------------------------------------------
+    - Language: Java
+    - Min SDK: API 21 (Android 5.0)
+    - Target SDK: API 33 (Android 13)
+    - Major Libraries:
+    * AndroidX AppCompat
+    * Material Design Components
+    * ViewPager2 (page navigation)
+    * Room (local database)
+    - Notifications and Alarms:
+    * AlarmManager (exact alarms)
+    * NotificationManager + NotificationChannel
+    * BroadcastReceiver (AlarmReceiver)
+
+    - Architecture:
+    * MainActivity hosts TabLayout + ViewPager2, managing two Fragments.
+    * TimetableFragment dynamically builds the timetable grid, handles editing and alarm scheduling.
+    * CalendarFragment uses GridView + custom Adapter to display monthly calendar; Room stores events.
+    * EventScheduler utility class schedules/cancels alarms.
+
+    ---------------------------------------------------------------------
+    4. Installation and Running
+    ---------------------------------------------------------------------
+    1. Open the project in Android Studio.
+    2. Ensure dependencies are added (see app/build.gradle).
+    3. Connect an Android device or start an emulator (API 29+ recommended).
+    4. Click Run to build and install.
+
+    Note: On first run, the app will request “exact alarm” and “notification” permissions.
+    Please grant them, otherwise reminders will not work.
+
+    ---------------------------------------------------------------------
+    5. User Guide
+    ---------------------------------------------------------------------
+    【Timetable】
+    - Edit a cell: Tap any cell, enter text (use \n for line breaks), tap Save.
+    - Add a time slot: Tap the bottom button “➕ Add Time Slot”, enter a label (e.g., "2pm").
+    - Edit a time label: Tap the leftmost time text (e.g., “8am”) of that row, enter new label.
+    - Delete a time slot: Tap the red ❌ button on the far right of that row.
+
+    【Calendar】
+    - Change month: Tap “Previous Month” or “Next Month”.
+    - Add an event: Tap any date, fill in title, select tag, optionally set a reminder time, then Save.
+    - View events: Dates with events show colored dots below the date number.
+    (Editing events not yet available, can be extended.)
+
+    【Reminders】
+    - Timetable reminders: If a cell has content, a notification will be sent 1 hour **before**
+    the corresponding time slot. Example: “8am” cell → notification at 7:00am.
+    - Calendar event reminders: If a reminder time is set, a notification appears at that exact time.
+    - Tapping any notification opens the main app screen.
+
+    ---------------------------------------------------------------------
+    6. Permissions
+    ---------------------------------------------------------------------
+    - SCHEDULE_EXACT_ALARM: Required for exact alarm scheduling (Android 12+ user grant).
+    - POST_NOTIFICATIONS: Required to show notifications (Android 13+ runtime permission).
+    - No network, location, or storage permissions.
+
+    ---------------------------------------------------------------------
+    7. Known Limitations and Future Plans
+    ---------------------------------------------------------------------
+    【Current Limitations】
+    - Calendar events cannot be edited or deleted (only added).
+    - Timetable reminders are based solely on “cell not empty”; no per‑reminder toggle.
+    - No recurring reminders (daily/weekly/monthly) for calendar events.
+    - No backup/restore feature.
+
+    【Planned Improvements】
+    - Add event edit/delete dialog.
+    - Support recurring reminders (daily, weekly, monthly).
+    - Export/import data (CSV/JSON).
+    - Dark mode support.
+
+    ---------------------------------------------------------------------
+    8. Support and Feedback
+    ---------------------------------------------------------------------
+    For bugs or feature requests, please contact:
+    - Project repository: https://github.com/terryouo123/DayGuide-Android-App
+
+    Thank you for using this app!
+    </string>
+</resources>

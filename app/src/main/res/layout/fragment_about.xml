@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".MeFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+
+    <ImageView
+        android:layout_width="350dp"
+        android:layout_height="480dp"
+        android:src="@drawable/background3"
+        android:layout_marginTop="100dp"
+        android:layout_gravity="center_horizontal"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="120dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Who are we?"
+            android:textStyle="bold"
+            android:textSize="20sp">
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="We are a group of four HKUSPACE students
+who are enthusiastic about IT. We observed that students often ignore
+the importance of weather that brings inconvenience to their lives."
+            android:layout_marginLeft="50sp"
+            android:layout_marginRight="50sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:textSize="18sp">
+        </TextView>
+
+        <View
+            android:layout_width="280dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="10dp"
+            android:background="#ccc" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Why do we build this app?"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="15dp">
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DayGuide is a purpose-built all-in-one
+Android application designed to streamline daily commutes and
+academic scheduling for students.\n\nThe app focuses on eliminates
+this app-switching fatigue by providing everything in a single dashboard."
+            android:layout_marginLeft="50sp"
+            android:layout_marginRight="50sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:textSize="18sp">
+        </TextView>
+    </LinearLayout>
+</FrameLayout>
